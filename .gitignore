@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables (SÉCURITÉ)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Clés API et secrets
+*.key
+*.pem
+*.p12
+*.jks
+keystore.properties
+release.keystore
+*.keystore
+
+# Android build
+android/.gradle/
+android/app/build/
+android/build/
+build_output.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

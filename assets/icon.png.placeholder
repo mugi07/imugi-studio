@@ -1,0 +1,11 @@
+# Placez votre icône ici
+
+Remplacez ce fichier par votre vraie icône :
+- Nom : `icon.png`
+- Taille : 1024x1024 pixels
+- Format : PNG
+
+Ensuite, exécutez : `npx capacitor-assets generate`
+
+
+

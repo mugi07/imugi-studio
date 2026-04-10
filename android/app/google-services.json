@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "980138579788",
+    "project_id": "gen-lang-client-0806908545",
+    "storage_bucket": "gen-lang-client-0806908545.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980138579788:android:af538eb40903f9efd1a1e9",
+        "android_client_info": {
+          "package_name": "com.imugiai.studio"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980138579788-45r6auelc2ce46a041a52u7lmm2p31gf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.imugiai.studio",
+            "certificate_hash": "91ca455de8490eeb300debec4d6a78076da03198"
+          }
+        },
+        {
+          "client_id": "980138579788-a5bqn6dji76hfqscqrn0fjnupuqc25a5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.imugiai.studio",
+            "certificate_hash": "ed431a61dda9411b886aaa4c8ee7b1d161119e2d"
+          }
+        },
+        {
+          "client_id": "980138579788-pi59mgqu2lnpq3lcm7bggamhc2bbs39j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhS9pFXwTHaoOePoiD0wSahNP1IZFPrXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980138579788-6bd162t1337vb41aekbg3fhgrjrqt31m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
